@@ -1,0 +1,13 @@
+.git
+.env
+.env.*
+__pycache__
+**/__pycache__
+*.pyc
+venv/
+.venv/
+Dataset/
+Frontend/
+uploads/
+prediction_logs.json
+test_clinics.py
