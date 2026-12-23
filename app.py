@@ -29,7 +29,7 @@ gemini_client = (
 # Load skin lesion detection model
 MODEL_PATH = os.path.join(
     BASE_DIR,
-    "Model",
+    "model",
     "final_efficient_ham10000_model.keras"
 )
 
