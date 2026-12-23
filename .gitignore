@@ -1,0 +1,28 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Private data
+Dataset/
+uploads/
+prediction_logs.json
+
+# Separate frontend
+Frontend/
+
+# Temporary files
+test_clinics.py
+
+# IDE files
+.vscode/
+.idea/

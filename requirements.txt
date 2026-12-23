@@ -1,5 +1,9 @@
-flask
+Flask
 flask-cors
 tensorflow
-pillow
 numpy
+opencv-python-headless
+Pillow
+google-genai
+python-dotenv
+gunicorn
